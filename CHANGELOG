@@ -1,3 +1,38 @@
+v1.4.4
+2026.11.25: Added honeypot option as [auto] or user defined ports with notification url [#WIP]
+2026.11.24: Adds chmod 600 on a main.conf every startup for additional security
+2026.11.24: Merged into a newer framework allows faster speeds and lower overhead
+
+v1.4.2
+2026.09.16: More optimizations, fixed hung after exit
+
+v1.4.0
+2026.03.14: Merge with latest library & multiple fixes & added advanced options
+
+2025.04.11: Added min_retry_wait to throttle denied connections
+2025.04.11: DNS auth prefetched every 1 minute, reduced workload
+2025.04.11: Text auth now supports subnets
+2025.04.11: Better logging output
+2025.04.10: Drastically improved socket performance
+2025.04.10: Added more advanced options to debug and filter initial packets
+
+v1.2.2
+2025.04.01: Updated libraries, framework
+2025.04.01: Added Linux ARM Aarch64 Support
+
+v1.2.0
+2024.05.05: Updated libraries, framework
+2024.05.05: Added Linux ARM Aarch64 Support
+
+v1.1.8
+2024.01.08: Fix socket.write() could hang
+
+v1.1.6
+2023.06.11: HTTP 100-Continue Fix, upgraded libraries
+
+v1.1.0
+2023.04.07: Fixed HTTP errors, colored CLI interface
+
 v1.0.8
 2023.02.18: Fix error on invalid http arguments
 2023.02.18: Fix null on URL
