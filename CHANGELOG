@@ -1,5 +1,12 @@
+Feature we are working on:
+- Honeypot
+
+v1.4.6
+2026.12.01: Adds TCP_NODELAY to improve latency
+2026.11.30: Fix broken TLS server
+2026.11.29: Significant speed improvement under the hood
+
 v1.4.4
-2026.11.25: Added honeypot option as [auto] or user defined ports with notification url [#WIP]
 2026.11.24: Adds chmod 600 on a main.conf every startup for additional security
 2026.11.24: Merged into a newer framework allows faster speeds and lower overhead
 
