@@ -1,6 +1,9 @@
 Feature we are working on:
 - Honeypot
 
+v1.4.8
+2026.12.09: Added startup check on auth mechanisms to avoid early blacklists
+
 v1.4.6
 2026.12.01: Adds TCP_NODELAY to improve latency
 2026.11.30: Fix broken TLS server
