@@ -1,6 +1,9 @@
 Feature we are working on:
 - Honeypot
 
+v1.5.2
+2026.12.18: Fix cleanup warnings
+
 v1.5.0
 2026.12.16: Fix software might start too quickly ends up permission denied error
 
