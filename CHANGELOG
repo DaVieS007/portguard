@@ -1,6 +1,11 @@
 Feature we are working on:
 - Honeypot
 
+v1.5.4
+2026.12.19: Strip ; from config files after values
+2026.12.19: More and effective cleanups reduces memory footprint
+2026.12.19: Warning messages are displayed once per session
+
 v1.5.2
 2026.12.18: Fix cleanup warnings
 
